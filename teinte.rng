@@ -1315,6 +1315,12 @@
                 <choice>
                   <a:documentation>Pour encadrés hors flux</a:documentation>
                   <value>border</value>
+                  <a:documentation>Centré</a:documentation>
+                  <value>center</value>
+                  <a:documentation>Gauche</a:documentation>
+                  <value>left</value>
+                  <a:documentation>Droite</a:documentation>
+                  <value>right</value>
                   <a:documentation>Petites capitales (small caps)</a:documentation>
                   <value>sc</value>
                 </choice>
