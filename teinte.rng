@@ -358,6 +358,8 @@
             <value>notes</value>
             <a:documentation>Un poème</a:documentation>
             <value>poem</value>
+            <a:documentation>Partie contenant généralement des chapitre</a:documentation>
+            <value>part</value>
             <a:documentation>Postface, paratexte, généralement en &lt;back></a:documentation>
             <value>postface</value>
             <a:documentation>Préface, paratexte, généralement en &lt;front></a:documentation>
