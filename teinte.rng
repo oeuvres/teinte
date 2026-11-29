@@ -711,14 +711,15 @@
             <ref name="date"/>
             <ref name="emph"/>
             <ref name="foreign"/>
+            <ref name="formula"/>
             <ref name="hi"/>
+            <ref name="indexable"/>
             <ref name="lb"/>
             <ref name="listPerson"/>
             <ref name="note"/>
             <ref name="num"/>
             <ref name="pb"/>
             <ref name="ref"/>
-            <ref name="indexable"/>
           </choice>
         </oneOrMore>
       </element>
