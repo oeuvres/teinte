@@ -41,6 +41,7 @@
             <value>observation</value>
             <value>proof</value>
             <value>technique</value>
+            <value>remarque</value>
           </choice>
         </attribute>
       </optional>
