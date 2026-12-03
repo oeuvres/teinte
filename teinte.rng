@@ -2261,6 +2261,7 @@
           <ref name="note"/>
           <ref name="point"/>
           <ref name="ref"/>
+          <ref name="rs"/>
           <ref name="surname"/>
         </choice>
       </zeroOrMore>
@@ -2654,12 +2655,9 @@
         <ref name="index-atts"/>
         <ref name="xml-atts"/>
         <ref name="rendering.char"/>
-        <attribute name="type">
-          <choice>
-            <a:documentation>Événement</a:documentation>
-            <value>event</value>
-          </choice>
-        </attribute>
+        <optional>
+          <attribute name="type"/>
+        </optional>
         <zeroOrMore>
           <choice>
             <text/>
@@ -2711,6 +2709,9 @@
         <ref name="index-atts"/>
         <ref name="xml-atts"/>
         <ref name="rendering.char"/>
+        <optional>
+          <attribute name="type"/>
+        </optional>
         <zeroOrMore>
           <choice>
             <text/>

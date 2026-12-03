@@ -598,6 +598,7 @@
         <optional>
           <attribute name="rend">
             <choice>
+              <value>b</value>
               <value>i</value>
               <value>italic</value>
               <value>sc</value>
