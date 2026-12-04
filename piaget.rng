@@ -60,6 +60,9 @@
           </choice>
         </attribute>
       </optional>
+      <optional>
+        <ref name="xml.lang"/>
+      </optional>
     </define>
     <define name="att.target">
       <optional>
